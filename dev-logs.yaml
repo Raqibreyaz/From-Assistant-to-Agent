@@ -1,0 +1,13 @@
+- Python objects not always JSON serialisable, need to convert them into dictionary first e.g SimpleNamespace
+
+- unlike javascript, we can sort dictionaries in python
+
+- model can give function names and arguments for tool call in chunks while streaming(see the screenshot), so we need to collect all those values first
+
+- signal like SIGINT can be handle in try-except block by KeyboardInterrupt.
+
+- given tool_calls must be added in the history with role 'assistant'
+
+- output of each tool must be added with role 'tool' along with their id 'tool_call_id'
+
+- we can customise the behavior of our LLM by role 'system'

@@ -28,22 +28,52 @@ messages = [
 # max no of tool calls rounds for 1 user question
 MAX_STEPS = 5
 
-while True:
-    message = input("\nYou: ").strip()
+def main():
+    while True:
+        message = input("\nYou: ").strip()
 
-    if message.lower() in ["exit", "bye", "quit", "goodbye"]:
-        break
+        if message.lower() in ["exit", "bye", "quit", "goodbye"]:
+            break
 
-    messages.append({"role":"user", "content": message})
+        messages.append({"role":"user", "content": message})
 
-    for step in range(MAX_STEPS):
+        for step in range(MAX_STEPS):
+            content, tool_calls = stream_chat(messages)
+            
+            if content:
+                messages.append({"role": "assistant", "content": content})
+                break
+            
+            if not tool_calls:
+                break
+            
+            messages.append({'role': "assistant", 'tool_calls': tool_calls})   
+
+            log(f"Step {step+1}: model requested {len(tool_calls)} tool call(s)")
+
+            for tool_call in tool_calls:
+                output = run_tool(tool_call=tool_call)
+                
+                messages.append({
+                    "role": "tool",
+                    "tool_call_id": tool_call["id"],
+                    "content": json.dumps(output)
+                    })
+        else:
+            # Ran out of steps for tool calling, Model never got final answer...
+            fallback = "Sorry, I could not finish this within the step limit."
+            messages.append({"role": "assistant", "content": fallback})
+    
+
+def stream_chat(messages):
+    try:
         stream = client.chat.completions.create(
-            model = os.getenv("MODEL"),
-            messages = messages,
-            tools=TOOLS,
-            stream=True
+                    model = os.getenv("MODEL"),
+                    messages = messages,
+                    tools=TOOLS,
+                    stream=True
         )
-
+        
         content = ""
         tool_calls_dict = {}
         
@@ -59,31 +89,19 @@ while True:
                 tc["id"] = tool_call.id if not tc["id"] else tc["id"]
                 tc["function"]["name"] += tool_call.function.name
                 tc["function"]["arguments"] += tool_call.function.arguments
-                               
+                                
             if piece.content: 
                 content += piece.content
                 print(piece.content, end = "", flush=True)
-            
-        if content:
-            messages.append({"role": "assistant", "content": content})
-            break
-        
-        tool_calls = [tool_call for index, tool_call in sorted(tool_calls_dict.items())]
-        
-        messages.append({'role': "assistant", 'tool_calls': tool_calls})        
-
-        log(f"Step {step+1}: model requested {len(tool_calls)} tool call(s)")
-
-        for tool_call in tool_calls:
-            output = run_tool(tool_call=tool_call)
-            
-            messages.append({
-                "role": "tool",
-                "tool_call_id": tool_call["id"],
-                "content": json.dumps(output)
-                })
-    else:
-        # Ran out of steps for tool calling, Model never got final answer...
-        fallback = "Sorry, I could not finish this within the step limit."
-        messages.append({"role": "assistant", "content": fallback})
     
+    except KeyboardInterrupt:
+        print("Stopped by you.")
+        tool_calls_dict = {}
+        content = ""
+        
+    tool_calls = [tool_call for index, tool_call in sorted(tool_calls_dict.items())]
+    
+    return content, tool_calls
+
+if __name__ == "__main__":
+    main()
