@@ -25,7 +25,7 @@ messages = [
     }
 ]
 
-# max no of model rounds for 1 user question
+# max no of tool calls rounds for 1 user question
 MAX_STEPS = 5
 
 while True:
@@ -34,7 +34,7 @@ while True:
     if message.lower() in ["exit", "bye", "quit", "goodbye"]:
         break
 
-    messages.append({"role":"user", "content":message})
+    messages.append({"role":"user", "content": message})
 
     for step in range(MAX_STEPS):
         stream = client.chat.completions.create(
@@ -45,13 +45,21 @@ while True:
         )
 
         content = ""
-        tool_calls = []
+        tool_calls_dict = {}
         
         for chunk in stream:
             piece = chunk.choices[0].delta
 
-            if piece.tool_calls:
-                tool_calls.append(piece.tool_calls[0])
+            for tool_call in (piece.tool_calls or []):
+                tc = tool_calls_dict.setdefault(
+                    tool_call.index,
+                    {"id": "", "function": { "name": "", "arguments": ""}}
+                )
+                
+                tc["id"] = tool_call.id if not tc["id"] else tc["id"]
+                tc["function"]["name"] += tool_call.function.name
+                tc["function"]["arguments"] += tool_call.function.arguments
+                               
             if piece.content: 
                 content += piece.content
                 print(piece.content, end = "", flush=True)
@@ -59,6 +67,8 @@ while True:
         if content:
             messages.append({"role": "assistant", "content": content})
             break
+        
+        tool_calls = [tool_call for index, tool_call in sorted(tool_calls_dict.items())]
         
         messages.append({'role': "assistant", 'tool_calls': tool_calls})        
 
@@ -69,7 +79,7 @@ while True:
             
             messages.append({
                 "role": "tool",
-                "tool_call_id": tool_call.id,
+                "tool_call_id": tool_call["id"],
                 "content": json.dumps(output)
                 })
     else:

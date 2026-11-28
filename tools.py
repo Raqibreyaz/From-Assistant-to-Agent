@@ -15,10 +15,10 @@ def get_user_city():
     return "Varanasi"
 
 def run_tool(tool_call):
-    func_name = tool_call.function.name
+    func_name = tool_call["function"]["name"]
     
     try:
-        args = json.loads(tool_call.function.arguments)
+        args = json.loads(tool_call["function"]["arguments"])
         log(f"🔧 {func_name}({args})")
         function = FUNCTION_NAME_TO_FUNCTION_MAP[func_name]
         output = function(**args)
