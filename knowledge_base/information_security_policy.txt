@@ -1,0 +1,26 @@
+ACME TECH SOLUTIONS - INFORMATION SECURITY POLICY
+Effective Date: February 1, 2026
+Owner: Information Security Team (security@acmetech.example)
+
+1. SCOPE
+This policy applies to all employees, contractors, and interns accessing Acme Tech Solutions systems, networks, or customer data.
+
+2. AUTHENTICATION AND ACCESS CONTROL
+- Multi-Factor Authentication (MFA) is mandatory for all corporate accounts (email, SSO, cloud consoles, VPN, and code repositories). Hardware security keys or authenticator apps are required; SMS MFA is prohibited.
+- Passwords must be at least 14 characters long and stored in the company-approved password manager (1Password). Password reuse across personal and work accounts is forbidden.
+- Access follows the Principle of Least Privilege and is reviewed quarterly.
+
+3. DEVICE AND NETWORK SECURITY
+- All laptops must use full-disk encryption (FileVault on macOS, BitLocker on Windows) and auto-lock after 5 minutes of inactivity.
+- Operating system security patches must be applied within 7 days of release.
+- When working on public or untrusted Wi-Fi (airports, cafes, hotels), employees must connect through the corporate VPN.
+- USB storage drives from unknown sources are strictly prohibited.
+
+4. DATA CLASSIFICATION
+- Public: Marketing materials and published documentation.
+- Internal: Policies, roadmaps, and internal Slack messages (do not share externally).
+- Confidential / Restricted: Customer PII, financial records, source code, and API keys. Must be encrypted in transit and at rest, and never stored on personal devices.
+
+5. INCIDENT REPORTING
+- Suspected phishing emails, lost/stolen devices, or accidental data exposure must be reported to security@acmetech.example or the #security-incidents Slack channel within 1 hour of discovery.
+- Employees will never be penalized for reporting a suspected security incident in good faith.

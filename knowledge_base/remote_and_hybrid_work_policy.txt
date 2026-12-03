@@ -1,0 +1,22 @@
+ACME TECH SOLUTIONS - REMOTE AND HYBRID WORK POLICY
+Effective Date: January 1, 2026
+Owner: Workplace & People Operations (workplace@acmetech.example)
+
+1. WORK ARRANGEMENTS
+Acme Tech Solutions operates on a flexible hybrid model:
+- Hybrid Employees (within 40 km of an office): Expected in-office 2 days per week (Tuesday and Thursday are anchor collaboration days).
+- Fully Remote Employees: Pre-approved roles outside office commuting zones may work remotely full-time, with quarterly travel to team offsites covered by the company.
+
+2. CORE WORKING HOURS AND AVAILABILITY
+- Standard full-time schedule is 40 hours per week.
+- Core collaboration hours are 10:00 AM to 3:00 PM in the employee's primary team time zone. Employees should be reachable on Slack and available for meetings during core hours.
+- Flexible start and end times are supported outside core hours with manager alignment.
+
+3. HOME OFFICE STIPEND AND EQUIPMENT
+- New hires receive a company-managed laptop, charger, and a one-time $800 USD home office setup stipend for an ergonomic chair, desk, monitor, or peripherals.
+- Existing employees receive an annual $300 USD workspace refresh stipend and $50 USD/month internet reimbursement via payroll.
+- All company-issued hardware remains Acme Tech Solutions property and must be returned upon separation.
+
+4. WORK FROM ANYWHERE (TEMPORARY INTERNATIONAL/DOMESTIC REMOTE WORK)
+- Employees may work from a different domestic or international location for up to 30 calendar days per year with manager and HR approval at least 2 weeks in advance.
+- Work is restricted in embargoed countries or jurisdictions where tax/data compliance risks exist; check with People Operations before booking travel.

@@ -1,0 +1,30 @@
+ACME TECH SOLUTIONS - LEAVE AND PAID TIME OFF (PTO) POLICY
+Effective Date: January 1, 2026
+Owner: People Operations (hr@acmetech.example)
+
+1. PURPOSE
+This policy outlines paid and unpaid leave entitlements for full-time and part-time employees at Acme Tech Solutions.
+
+2. ANNUAL PAID TIME OFF (PTO)
+- Full-time employees accrue 20 days (160 hours) of PTO per calendar year, accrued monthly at 1.67 days per month.
+- Employees with 5+ years of tenure receive 25 days (200 hours) per year.
+- Up to 5 unused PTO days may be carried over into the next calendar year. Unused days beyond 5 expire on December 31 unless prohibited by local law.
+- Part-time employees working at least 20 hours per week accrue PTO on a pro-rata basis.
+
+3. SICK AND WELLNESS LEAVE
+- Employees receive 10 paid sick days per year, available immediately upon hire (does not carry over).
+- Sick leave may be used for personal illness, medical/dental appointments, mental health days, or caring for an immediate family member.
+- A doctor's note is required only for absences exceeding 3 consecutive business days.
+
+4. PARENTAL LEAVE
+- Primary and secondary caregivers are eligible for 16 weeks of 100% paid parental leave following birth, adoption, or foster placement.
+- Parental leave may be taken continuously or intermittently within 12 months of the qualifying event.
+
+5. BEREAVEMENT AND JURY DUTY
+- Up to 5 paid days for the loss of an immediate family member and 2 paid days for extended family.
+- Full regular pay is maintained for required jury duty or court witness summons.
+
+6. REQUEST AND APPROVAL PROCESS
+- Requests for 1-2 days should be submitted in the HR portal at least 3 business days in advance.
+- Requests for 3 or more consecutive days require manager approval at least 2 weeks in advance.
+- For unexpected sick leave, notify your manager via Slack or email before 10:00 AM local time.

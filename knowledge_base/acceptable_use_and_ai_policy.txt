@@ -1,0 +1,18 @@
+ACME TECH SOLUTIONS - ACCEPTABLE USE AND GENERATIVE AI POLICY
+Effective Date: March 1, 2026
+Owner: IT & Security Governance (it-support@acmetech.example)
+
+1. ACCEPTABLE USE OF COMPANY SYSTEMS
+- Company laptops, email, Slack, and cloud accounts are provided primarily for business purposes. Limited, incidental personal use is permitted provided it does not interfere with work, consume excessive bandwidth, or violate company policies.
+- Installing unapproved software, browser extensions from untrusted publishers, or pirated media on company devices is prohibited.
+- Employees have no expectation of privacy regarding data stored on or transmitted through company systems.
+
+2. USE OF GENERATIVE AI TOOLS
+- Approved Tools: Employees may use company-licensed enterprise AI tools (e.g., enterprise LLM workspaces with zero-data-retention agreements) for coding assistance, drafting, summarization, and research.
+- Unapproved Tools: Personal or free public AI accounts must NEVER be used for company work.
+- Restricted Data: Never input customer PII, authentication credentials, API keys, proprietary source code, unreleased financial figures, or legal contracts into unapproved AI services.
+- Human Review: All AI-generated code, communications, and analysis must be reviewed and verified by a qualified employee for accuracy, licensing compliance, and security vulnerabilities before use or release.
+
+3. SOCIAL MEDIA AND EXTERNAL COMMUNICATIONS
+- Only designated spokespersons may speak on behalf of Acme Tech Solutions to the press or on official company channels.
+- On personal social media, employees must clarify that opinions are their own and must not disclose confidential company or customer information.

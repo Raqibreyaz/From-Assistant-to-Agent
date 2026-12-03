@@ -1,0 +1,24 @@
+ACME TECH SOLUTIONS - EXPENSE AND REIMBURSEMENT POLICY
+Effective Date: January 15, 2026
+Owner: Finance & Accounting (finance@acmetech.example)
+
+1. GENERAL PRINCIPLES
+Acme Tech Solutions reimburses reasonable, pre-approved, business-related expenses incurred while performing job duties. Itemized receipts are required for all expenses over $25 USD.
+
+2. TRAVEL AND LODGING
+- Flights: Economy class for all domestic and international flights under 6 hours. Premium economy may be approved by a VP for flights exceeding 6 hours.
+- Hotels: Up to $250 USD/night (standard cities) or $350 USD/night (high-cost cities such as New York, San Francisco, London, Tokyo), excluding taxes.
+- Ground Transportation: Public transit, standard rideshare (UberX/Lyft), or mileage reimbursement at the current IRS/local statutory rate.
+
+3. MEALS AND ENTERTAINMENT
+- Business Travel Meals: Up to $75 USD per day per employee (breakfast $15, lunch $25, dinner $35).
+- Team Lunches / Client Dinners: Require manager pre-approval. Alcohol is capped at two drinks per person and is non-reimbursable unless part of a pre-approved client event.
+
+4. SOFTWARE, BOOKS, AND LEARNING
+- Employees receive an annual $1,200 USD Learning & Development (L&D) budget for courses, conferences, certifications, and technical books.
+- SaaS subscriptions over $50 USD/month require IT and Security approval before purchase.
+
+5. SUBMISSION AND REIMBURSEMENT TIMELINE
+- Expense reports must be submitted in Expensify within 30 calendar days of the transaction date.
+- Expenses submitted after 60 days will not be reimbursed without CFO exception.
+- Approved expenses are reimbursed in the next bi-weekly payroll cycle.
