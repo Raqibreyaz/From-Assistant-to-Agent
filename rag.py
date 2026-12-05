@@ -109,7 +109,8 @@ def search(text, k = 3):
             "score": score,
             "source": chunk["source"],
             "text": chunk["text"],
-            "size": len(chunk["text"])
+            "size": len(chunk["text"]),
+            "chunk_id": chunk["chunk_id"]
         })
     
     results.sort(reverse=True, key = lambda result: result["score"])

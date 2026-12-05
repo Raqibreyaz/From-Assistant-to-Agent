@@ -30,7 +30,7 @@ def run_tool(tool_call):
     return output
     
 def search_knowledge_base(query):    
-    results = search(text=query, k=1)
+    results = search(text=query, k=3)
     blocks = []
     
     log(f"KnowledgeBase Search: {query}")
